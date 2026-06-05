@@ -1,0 +1,12 @@
+streamlit
+chromadb
+PyMuPDF
+sentence-transformers
+requests
+Pillow
+numpy
+rapidocr-onnxruntime
+pytesseract
+transformers
+torch
+accelerate

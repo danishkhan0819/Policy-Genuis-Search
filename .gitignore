@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Generated vector index (rebuilt via ingest.py)
+storage/
+
+# Local uploads (user-provided files)
+data/uploads/*
+!data/uploads/.gitkeep
+data/upload_archive/*
